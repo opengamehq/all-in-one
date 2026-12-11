@@ -22,7 +22,7 @@ How the skills fit into making and shipping a game is at [docs.opengame.io](http
 
 ## Changes
 
-This is version 1.0.29. [CHANGELOG.md](CHANGELOG.md) lists what changed in each one.
+This is version 1.0.33. [CHANGELOG.md](CHANGELOG.md) lists what changed in each one.
 
 ## Issues
 
